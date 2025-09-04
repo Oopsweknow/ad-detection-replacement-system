@@ -1,0 +1,87 @@
+# 開發者工具（不需要分發給使用者）
+tools/clean_for_release.py
+
+# 測試和個人設定檔案
+ad_replacer_config.json
+config.py
+
+# 上傳的圖片檔案
+replace_image/*.jpg
+replace_image/*.jpeg
+replace_image/*.png
+replace_image/*.gif
+replace_image/*.bmp
+replace_image/*.webp
+
+# 但保留記錄檔案結構
+!replace_image/
+!replace_image/.gitkeep
+!replace_image/image_records.json
+
+# 截圖結果
+screenshots/
+!screenshots/
+!screenshots/.gitkeep
+
+# 日誌檔案
+logs/
+*.log
+!logs/
+!logs/.gitkeep
+
+# Python 相關
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虛擬環境
+venv/
+env/
+ENV/
+image_upload_env/
+
+# IDE 設定
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系統檔案
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 環境變數
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 臨時檔案
+*.tmp
+*.temp
+*.bak
+
+# 資料庫檔案
+*.db
+*.sqlite
+*.sqlite3
